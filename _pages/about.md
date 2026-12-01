@@ -32,7 +32,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/dexmimicanything.png' alt="DexMimicAnything overview and real-world dexterous tool use" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay loop muted playsinline controls preload="metadata" poster="images/dexmimicanything-poster.webp" width="800" height="450" aria-label="DexMimicAnything: dexterous hammer manipulation"><source src="images/dexmimicanything.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations](https://arxiv.org/abs/2611.39288)
