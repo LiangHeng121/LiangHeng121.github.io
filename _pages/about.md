@@ -32,6 +32,27 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/dexmimicanything.png' alt="DexMimicAnything overview and real-world dexterous tool use" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations](https://arxiv.org/abs/2611.39288)
+
+Han Yang, Jielin Wu, **Liang Heng**, Xiangrui Jiang, Siqiao Huang, Yide Liu, Guanqi He, Xiaohan Liu
+
+[[Project]](https://dexmimicanything.github.io/) [[PDF]](https://arxiv.org/pdf/2611.39288)
+
+<details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@misc{yang2026dexmimicanythinglearninggeneralizableinhand,
+  title={DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations},
+  author={Han Yang and Jielin Wu and Liang Heng and Xiangrui Jiang and Siqiao Huang and Yide Liu and Guanqi He and Xiaohan Liu},
+  year={2026},
+  eprint={2611.39288},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2611.39288}
+}</pre><button class="copy-bib" onclick="copyBib(this)">Copy</button></details>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/humdex.gif' alt="sym" width="100%"><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:WF5omc3nYNoC'></span></div></div></div>
 <div class='paper-box-text' markdown="1">
 
