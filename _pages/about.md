@@ -32,12 +32,14 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 # 📝 Publications 
 
+<sup>*</sup> Equal contribution.
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay muted playsinline controls preload="metadata" poster="images/dexmimicanything-grid-poster.jpg" width="960" height="540" aria-label="DexMimicAnything: four demos showing nail pulling, screwdriver, light bulb, and T-handle wrench manipulation"><source src="images/dexmimicanything-grid.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations](https://arxiv.org/abs/2611.39288)
 
-Han Yang, Jielin Wu, **Liang Heng**, Xiangrui Jiang, Siqiao Huang, Yide Liu, Guanqi He, Xiaohan Liu
+Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangrui Jiang, Siqiao Huang, Yide Liu, Guanqi He, Xiaohan Liu
 
 [[Project]](https://dexmimicanything.github.io/) [[PDF]](https://arxiv.org/pdf/2611.39288)
 
@@ -58,7 +60,7 @@ Han Yang, Jielin Wu, **Liang Heng**, Xiangrui Jiang, Siqiao Huang, Yide Liu, Gua
 
 [HumDex: Humanoid Dexterous Manipulation Made Easy](https://arxiv.org/abs/2603.12260)
 
-**Liang Heng**, Yihe Tang, Jiajun Xu, Henghui Bao, Di Huang, Yue Wang
+**Liang Heng**<sup>*</sup>, Yihe Tang<sup>*</sup>, Jiajun Xu, Henghui Bao, Di Huang, Yue Wang
 
 [[Project]](https://psi-lab.ai/humdex/) [[PDF]](https://arxiv.org/pdf/2603.12260) [[Code]](https://github.com/physical-superintelligence-lab/humdex)
 
@@ -76,7 +78,7 @@ Han Yang, Jielin Wu, **Liang Heng**, Xiangrui Jiang, Siqiao Huang, Yide Liu, Gua
 
 [ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation](https://arxiv.org/abs/2506.15953)
 
-**Liang Heng**, Haoran Geng, Kaifeng Zhang, Pieter Abbeel, Jitendra Malik
+**Liang Heng**<sup>*</sup>, Haoran Geng<sup>*</sup>, Kaifeng Zhang, Pieter Abbeel, Jitendra Malik
 
 [[Project]](https://roboverseorg.github.io/ViTacFormerPage/) [[PDF]](https://arxiv.org/pdf/2506.15953) [[Code]](https://github.com/RoboVerseOrg/ViTacFormer) [[X]](https://x.com/HaoranGeng2/status/1942603430750756896)
 
@@ -94,7 +96,7 @@ Han Yang, Jielin Wu, **Liang Heng**, Xiangrui Jiang, Siqiao Huang, Yide Liu, Gua
 
 [Imagine2Act: Leveraging Object-Action Motion Consistency from Imagined Goals for Robotic Manipulation](https://arxiv.org/abs/2509.17125)
 
-**Liang Heng**, Jiadong Xu, Yiwen Wang, Xiaoqi Li, Muhe Cai, Yan Shen, Juan Zhu, Guanghui Ren, Hao Dong
+**Liang Heng**<sup>*</sup>, Jiadong Xu<sup>*</sup>, Yiwen Wang<sup>*</sup>, Xiaoqi Li<sup>*</sup>, Muhe Cai, Yan Shen, Juan Zhu, Guanghui Ren, Hao Dong
 
 [[Project]](https://sites.google.com/view/imagine2act) [[PDF]](https://arxiv.org/pdf/2509.17125) [[Code]](https://github.com/LiangHeng121/Imagine2Act)
 
@@ -112,7 +114,7 @@ Han Yang, Jielin Wu, **Liang Heng**, Xiangrui Jiang, Siqiao Huang, Yide Liu, Gua
 
 [RwoR: Generating Robot Demonstrations from Human Hand Collection for Policy Learning without Robot](https://arxiv.org/abs/2507.03930)
 
-**Liang Heng**, Xiaoqi Li, Shangqing Mao, Jiaming Liu, Ruolin Liu, Jingli Wei, Yu-Kai Wang, Yueru Jia, Chenyang Gu, Rui Zhao, Shanghang Zhang, Hao Dong
+**Liang Heng**<sup>*</sup>, Xiaoqi Li<sup>*</sup>, Shangqing Mao, Jiaming Liu, Ruolin Liu, Jingli Wei, Yu-Kai Wang, Yueru Jia, Chenyang Gu, Rui Zhao, Shanghang Zhang, Hao Dong
 
 [[Project]](https://rwor.github.io/) [[PDF]](https://arxiv.org/pdf/2507.03930)
 
@@ -149,7 +151,7 @@ Xiaoqi Li, **Liang Heng**, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao
 
 [Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation](https://arxiv.org/abs/2611.07229)
 
-Weiduo Yuan, Ze Yuan, Sihan Liu, Jionghao Wang, **Liang Heng**, Zhenyu Zhao, Yue Wang
+Weiduo Yuan<sup>*</sup>, Ze Yuan<sup>*</sup>, Sihan Liu<sup>*</sup>, Jionghao Wang, **Liang Heng**, Zhenyu Zhao, Yue Wang
 
 [[Project]](https://weiduoyuan.com/spatial-umi-dream/) [[PDF]](https://arxiv.org/pdf/2611.07229) [[Code]](https://github.com/Yewandou7/spatial_umi_dream) [[Benchmark]](https://github.com/ZeYuan06/RoboTwin-UMI)
 
@@ -170,7 +172,7 @@ Weiduo Yuan, Ze Yuan, Sihan Liu, Jionghao Wang, **Liang Heng**, Zhenyu Zhao, Yue
 
 [SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation](https://arxiv.org/abs/2606.08278)
 
-Songlin Wei, Zhenhao Ni, Jie Liu, Zhenyu Zhao, Junjie Ye, Hongyi Jing, Junkai Xia, Xiawei Liu, Michael Leong, **Liang Heng**, Di Huang, Yue Wang
+Songlin Wei<sup>*</sup>, Zhenhao Ni<sup>*</sup>, Jie Liu<sup>*</sup>, Zhenyu Zhao<sup>*</sup>, Junjie Ye, Hongyi Jing, Junkai Xia, Xiawei Liu, Michael Leong, **Liang Heng**, Di Huang, Yue Wang
 
 [[Project]](https://psi-lab.ai/SIMPLE/) [[PDF]](https://arxiv.org/pdf/2606.08278) [[Code]](https://github.com/physical-superintelligence-lab/SIMPLE)
 
@@ -188,7 +190,7 @@ Songlin Wei, Zhenhao Ni, Jie Liu, Zhenyu Zhao, Junjie Ye, Hongyi Jing, Junkai Xi
 
 [MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation](https://arxiv.org/abs/2503.20384)
 
-Rongyu Zhang, Menghang Dong, Yuan Zhang, **Liang Heng**, Xiaowei Chi, Gaole Dai, Li Du, Yuan Du, Shanghang Zhang
+Rongyu Zhang<sup>*</sup>, Menghang Dong<sup>*</sup>, Yuan Zhang, **Liang Heng**, Xiaowei Chi, Gaole Dai, Li Du, Yuan Du, Shanghang Zhang
 
 [[PDF]](https://arxiv.org/pdf/2503.20384) [[Code]](https://github.com/RoyZry98/MoLe-VLA-Pytorch)
 
@@ -247,7 +249,7 @@ Xiaoqi Li, Jiaming Liu, Nuowei Han, **Liang Heng**, Yandong Guo, Hao Dong, Yang 
 
 [A Self-Correcting Vision-Language-Action Model for Fast and Slow System Manipulation](https://arxiv.org/abs/2405.17418)
 
-Chenxuan Li, Jiaming Liu, Guanqun Wang, Xiaoqi Li, Sixiang Chen, **Liang Heng**, Chuyan Xiong, Jiaxin Ge, Renrui Zhang, Kaichen Zhou, Shanghang Zhang
+Chenxuan Li<sup>*</sup>, Jiaming Liu<sup>*</sup>, Guanqun Wang<sup>*</sup>, Xiaoqi Li, Sixiang Chen, **Liang Heng**, Chuyan Xiong, Jiaxin Ge, Renrui Zhang, Kaichen Zhou, Shanghang Zhang
 
 [[PDF]](https://arxiv.org/pdf/2405.17418)
 
