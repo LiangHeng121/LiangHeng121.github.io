@@ -17,15 +17,15 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a fourth-year undergraduate at <a href='https://yuanpei.pku.edu.cn/'>Yuanpei College</a>, <a href='https://www.pku.edu/'>Peking University</a>, majoring in Intelligence Science and Technology, and I expect to graduate in 2027. I am currently conducting research at <a href='https://www.cmu.edu/'>Carnegie Mellon University</a> with Prof. <a href='https://www.gshi.me/'>Guanya Shi</a>.
+I am a fourth-year undergraduate at <a href='https://yuanpei.pku.edu.cn/'>Yuanpei College</a>, <a href='https://www.pku.edu/'>Peking University</a>, majoring in Intelligence Science and Technology, and I expect to graduate in June 2027. I was a visiting undergraduate at <a href='https://www.berkeley.edu/'>UC Berkeley</a> through the Berkeley Global Access Program from January to August 2026.
 
-My research, advised by Prof. <a href='https://yuewang.xyz/'>Yue Wang</a> and Prof. <a href='https://zsdonghao.github.io/'>Hao Dong</a>, focuses on **Embodied AI**, **Dexterous Manipulation**, and **Humanoid Robots**. Broadly, I am interested in building general-purpose robots that perceive, learn, and act robustly in the unstructured physical world. I have also collaborated with Prof. <a href='https://people.eecs.berkeley.edu/~pabbeel/'>Pieter Abbeel</a> and Prof. <a href='https://people.eecs.berkeley.edu/~malik/'>Jitendra Malik</a> at <a href='https://www.sharpa.com/'>Sharpa</a>.
+My research focuses on **Embodied AI**, **Dexterous Manipulation**, and **Humanoid Robots**. Broadly, I am interested in building general-purpose robots that perceive, learn, and act robustly in the unstructured physical world. I have worked with Prof. <a href='https://yuewang.xyz/'>Yue Wang</a> at USC's PSI Lab and <a href='https://world-engine.ai/'>WorldEngine AI</a>, Prof. <a href='https://zsdonghao.github.io/'>Hao Dong</a> at PKU-Agibot Joint Lab, Prof. <a href='https://www.gshi.me/'>Guanya Shi</a> at <a href='https://lecar-lab.github.io/'>CMU's LeCAR Lab</a>, and Prof. <a href='https://people.eecs.berkeley.edu/~pabbeel/'>Pieter Abbeel</a> and Prof. <a href='https://people.eecs.berkeley.edu/~malik/'>Jitendra Malik</a> at <a href='https://www.sharpa.com/'>Sharpa</a>.
 
 I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 
 # 🔥 News
-- *2026.04*: &nbsp;🎉🎉 <a href='https://roboverseorg.github.io/ViTacFormerPage/'>ViTacFormer</a> is accepted by RSS 2026.
+- *2026.04*: &nbsp;🎉🎉 <a href='https://roboverseorg.github.io/ViTacFormerPage/'>ViTacFormer</a> is accepted by RSS 2026 (Oral).
 - *2026.01*: &nbsp;🎉🎉 <a href='https://sites.google.com/view/imagine2act'>Imagine2Act</a> is accepted by ICRA 2026.
 - *2025.08*: &nbsp;🎉🎉 <a href='https://openreview.net/forum?id=dT45OMevL5'>3DS-VLA</a> is accepted by CoRL 2025.
 - *2025.06*: &nbsp;🎉🎉 <a href='https://rwor.github.io/'>RwoR</a> is accepted by IROS 2025 (Oral).
@@ -73,7 +73,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div style="max-width:340px"><div class="badge">RSS 2026</div><img src='images/vitacformer.gif' alt="sym" width="100%"><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:LkGwnXOMwfcC'></span></div></div></div>
+<div class='paper-box'><div class='paper-box-image'><div style="max-width:340px"><div class="badge">RSS 2026 Oral</div><img src='images/vitacformer.gif' alt="sym" width="100%"><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:LkGwnXOMwfcC'></span></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation](https://arxiv.org/abs/2506.15953)
@@ -190,9 +190,9 @@ Songlin Wei<sup>*</sup>, Zhenhao Ni<sup>*</sup>, Jie Liu<sup>*</sup>, Zhenyu Zha
 
 [MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation](https://arxiv.org/abs/2503.20384)
 
-Rongyu Zhang<sup>*</sup>, Menghang Dong<sup>*</sup>, Yuan Zhang, **Liang Heng**, Xiaowei Chi, Gaole Dai, Li Du, Yuan Du, Shanghang Zhang
+Rongyu Zhang<sup>*</sup>, Menghang Dong<sup>*</sup>, Yuan Zhang, **Liang Heng**, Xiaowei Chi, Gaole Dai, Li Du, Dan Wang, Yuan Du, Shanghang Zhang
 
-[[PDF]](https://arxiv.org/pdf/2503.20384) [[Code]](https://github.com/RoyZry98/MoLe-VLA-Pytorch)
+[[Project]](https://sites.google.com/view/mole-vla) [[PDF]](https://arxiv.org/pdf/2503.20384) [[Code]](https://github.com/RoyZry98/MoLe-VLA-Pytorch)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@inproceedings{zhang2026mole,
   title={Mole-vla: Dynamic layer-skipping vision language action model via mixture-of-layers for efficient robot manipulation},
@@ -227,7 +227,7 @@ Xiaoqi Li, Lingyun Xu, Mingxu Zhang, Jiaming Liu, Yan Shen, Iaroslav Ponomarenko
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICRA 2025</div><img src='images/icra2025-3dwg.png' alt="sym" width="100%"><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:2osOgNQ5qMEC'></span></div></div></div>
 <div class='paper-box-text' markdown="1">
 
-[3D Weakly Supervised Visual Grounding at Category and Instance Levels](https://www.arxiv.org/abs/2505.01809)
+[3DWG: 3D Weakly Supervised Visual Grounding via Category and Instance-Level Alignment](https://www.arxiv.org/abs/2505.01809)
 
 Xiaoqi Li, Jiaming Liu, Nuowei Han, **Liang Heng**, Yandong Guo, Hao Dong, Yang Liu
 
@@ -263,26 +263,32 @@ Chenxuan Li<sup>*</sup>, Jiaming Liu<sup>*</sup>, Guanqun Wang<sup>*</sup>, Xiao
 </div>
 
 # 🎖 Honors and Awards
+- *2026* SenseTime Scholarship (30 undergraduates nationwide).
 - *2026* Huanyu Exploration Award, Yuanpei College, Peking University.
-- *2026* SenseTime Scholarship.
 - *2026* Academic Star of Hope, Yuanpei College, Peking University.
 - *2025* Yuanpei Young Scholar, Peking University.
 - *2023* Freshman Scholarship, Peking University.
+- *2022* Gold Medal, National High School Biology Olympiad (China).
 
 # 📖 Educations
 - *2023.09 - 2027.06 (expected)*, B.S. in Intelligence Science and Technology, Yuanpei College, Peking University, China.
+- *2026.01 - 2026.08*, Visiting Undergraduate, Berkeley Global Access Program, University of California, Berkeley, USA.
 
 # 💻 Internships
 - *2026.09 - Present*, Research Intern, [Wuji](https://wuji.tech/), Shenzhen, China.
-- *2025.11 - 2026.07*, Research Intern, [WorldEngine AI](https://world-engine.ai/), Los Angeles, USA.
+- *2025.11 - 2026.07*, Research Intern, [WorldEngine AI](https://world-engine.ai/), Shenzhen, China & Los Angeles, USA.
 - *2025.03 - 2025.08*, Research Intern, [Sharpa](https://www.sharpa.com/), Shanghai, China.
 - *2024.07 - 2025.03*, Research Intern, PKU-Agibot Joint Lab, Beijing, China.
 
 # 📄 Research Experiences
-- *2026.07 - Present*, working as a summer research intern at the [LeCAR Lab](https://lecar-lab.github.io/), Carnegie Mellon University, advised by Prof. [Guanya Shi](https://www.gshi.me/).
-- *2025.11 - 2026.07*, working as a research intern at the Physical Superintelligence (PSI) Lab, USC, advised by Prof. [Yue Wang](https://yuewang.xyz/).
+- *2026.09 - Present*, Research Intern at [Wuji Technology](https://wuji.tech/), Shenzhen, China.
+- *2026.07 - 2026.09*, Research Intern at the [LeCAR Lab](https://lecar-lab.github.io/), Carnegie Mellon University, advised by Prof. [Guanya Shi](https://www.gshi.me/).
+- *2025.11 - 2026.07*, Research Intern at the Physical Superintelligence (PSI) Lab, USC & [WorldEngine AI](https://world-engine.ai/), advised by Prof. [Yue Wang](https://yuewang.xyz/).
 - *2025.03 - 2025.08*, working as a research intern at [Sharpa](https://www.sharpa.com/), collaborating with Prof. [Pieter Abbeel](https://people.eecs.berkeley.edu/~pabbeel/) and Prof. [Jitendra Malik](https://people.eecs.berkeley.edu/~malik/).
 - *2024.07 - 2025.03*, working as a research intern at the PKU-Agibot Joint Lab, advised by Prof. [Hao Dong](https://zsdonghao.github.io/).
+
+# 📝 Academic Service
+Conference & Journal Reviewer: IEEE ICRA, IEEE/RSJ IROS, CoRL, IEEE RA-L.
 
 <br>
 

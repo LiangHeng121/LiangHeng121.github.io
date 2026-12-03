@@ -1,0 +1,236 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{XCharter}
+\usepackage[margin=0.66in, top=0.56in, bottom=0.58in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{needspace}
+
+% --- Color Palette (Refined Academic Navy, Teal & Plum) ---
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{subink}{HTML}{4A5568}
+\definecolor{accent}{HTML}{1B4F72}      % Deep Academic Navy for links & section accents
+\definecolor{venuepub}{HTML}{0E6251}    % Deep Forest Teal for published/accepted venues
+\definecolor{venuerev}{HTML}{6C3483}    % Muted Plum for Under Review
+\definecolor{venuepre}{HTML}{2874A6}    % Steel Blue for Preprints
+\definecolor{rulecolor}{HTML}{CBD5E0}
+
+\color{ink}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=accent,
+    linkcolor=accent,
+    citecolor=accent,
+    pdftitle={Liang Heng - Curriculum Vitae},
+    pdfauthor={Liang Heng}
+}
+
+% --- Page Header / Footer ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize\color{subink} Liang Heng $\cdot$ Curriculum Vitae $\cdot$ Page \thepage}
+
+% --- Section Styling ---
+\titleformat{\section}
+  {\large\bfseries\scshape\color{accent}}
+  {}{0em}{}
+  [\vspace{1pt}{\color{accent!75}\titlerule[0.7pt]}]
+\titlespacing*{\section}{0pt}{8.5pt}{4.5pt}
+
+% --- List Spacing ---
+\setlist[itemize]{leftmargin=1.35em, itemsep=1.7pt, topsep=1.7pt, parsep=0pt, label=\textcolor{accent}{\tiny$\bullet$}}
+\setlist[enumerate]{leftmargin=1.8em, itemsep=1.5pt, topsep=1.4pt, parsep=0pt}
+
+\setlength{\parindent}{0pt}
+\widowpenalty=10000
+\clubpenalty=10000
+
+% --- Helper Macros ---
+\newcommand{\pubitem}{\needspace{3.8\baselineskip}\item}
+\newcommand{\vpub}[1]{\mbox{\textbf{\textcolor{venuepub}{[#1]}}}}
+\newcommand{\vrev}[1]{\mbox{\textbf{\textcolor{venuerev}{[#1]}}}}
+\newcommand{\vpre}[1]{\mbox{\textbf{\textcolor{venuepre}{[#1]}}}}
+\newcommand{\extlink}[2]{\mbox{[\href{#1}{#2}]}}
+
+\newcommand{\expentry}[4]{%
+  \textbf{#1} \hfill \mbox{\color{subink}#2} \\
+  \textit{#3} \hfill \mbox{\textit{\color{subink}#4}}\vspace{3.5pt}
+}
+
+\newcommand{\projheader}[2]{%
+  \vspace{2pt}
+  \needspace{4\baselineskip}
+  \textbf{#1} \\[0.8pt]
+  {\small #2}\vspace{0.8pt}
+}
+
+\begin{document}
+
+% ==================== HEADER ====================
+\begin{center}
+    {\LARGE\bfseries Liang Heng} \\[5pt]
+    {\small
+      \href{mailto:2300017716@stu.pku.edu.cn}{\faEnvelope\enspace 2300017716@stu.pku.edu.cn}\hspace{0.7em}\textcolor{rulecolor}{$|$}\hspace{0.7em}%
+      \href{https://liangheng121.github.io/}{\faGlobe\enspace liangheng121.github.io}\hspace{0.7em}\textcolor{rulecolor}{$|$}\hspace{0.7em}%
+      \href{https://scholar.google.com/citations?user=cW-kkGwAAAAJ}{\faGraduationCap\enspace Google Scholar}\hspace{0.7em}\textcolor{rulecolor}{$|$}\hspace{0.7em}%
+      {\color{subink}\faPhone*\enspace +86-188-1058-2808}
+    } \\[3.5pt]
+    {\small \textbf{Research Interests:} {\color{subink}Embodied AI, Dexterous Manipulation, Humanoid Robots}}
+\end{center}
+\vspace{-4pt}
+
+% ==================== EDUCATION ====================
+\section{Education}
+
+\textbf{Peking University} \hfill {\color{subink}Beijing, China} \\
+\textit{B.S. in Intelligence Science and Technology, Yuanpei College} \hfill \textit{\color{subink}Sep 2023 -- Jun 2027 (expected)} \\[3.5pt]
+\textbf{University of California, Berkeley} \hfill {\color{subink}Berkeley, CA, US} \\
+\textit{Visiting Undergraduate (Berkeley Global Access Program)} \hfill \textit{\color{subink}Jan 2026 -- Aug 2026}
+
+% ==================== RESEARCH EXPERIENCE ====================
+\section{Research Experience}
+
+\expentry{Wuji Technology}{Shenzhen, China}{Research Intern}{Sep 2026 -- Present}
+
+\expentry{LeCAR Lab, Carnegie Mellon University}{Pittsburgh, PA, US}{Research Intern. Advised by Prof. Guanya Shi}{Jul 2026 -- Sep 2026}
+
+\expentry{Physical Superintelligence (PSI) Lab, USC \& WorldEngine AI}{Shenzhen, China \& Los Angeles, CA, US}{Research Intern. Advised by Prof. Yue Wang}{Nov 2025 -- Jul 2026}
+
+\expentry{Sharpa Robotics}{Shanghai, China}{Research Intern. Advised by Prof. Pieter Abbeel and Prof. Jitendra Malik}{Mar 2025 -- Aug 2025}
+
+\textbf{PKU--Agibot Joint Lab, Peking University} \hfill {\color{subink}Beijing, China} \\
+\textit{Research Intern. Advised by Prof. Hao Dong} \hfill \textit{\color{subink}Jul 2024 -- Mar 2025}
+
+% ==================== PUBLICATIONS ====================
+\section{Publications \& Preprints}
+{\footnotesize\color{subink} ($^*$ denotes equal contribution)}
+\vspace{1pt}
+
+\begin{enumerate}[label={[\arabic*]}]
+\sloppy
+
+
+    \item \textit{ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation}. \\
+    \textbf{Liang Heng}$^*$, Haoran Geng$^*$, Kaifeng Zhang, Pieter Abbeel, Jitendra Malik. \\
+    {\small \vpub{RSS 2026 Oral}\enspace \extlink{https://roboverseorg.github.io/ViTacFormerPage/}{Project}}
+
+
+
+    \item \textit{HumDex: Humanoid Dexterous Manipulation Made Easy}. \\
+    \textbf{Liang Heng}$^*$, Yihe Tang$^*$, Jiajun Xu, Henghui Bao, Di Huang, Yue Wang. \\
+    {\small \vpre{Preprint 2026}\enspace \extlink{https://psi-lab.ai/humdex/}{Project}}
+
+    \item \textit{RwoR: Generating Robot Demonstrations from Human Hand Collection for Policy Learning without Robot}. \\
+    \textbf{Liang Heng}$^*$, Xiaoqi Li$^*$, Shangqing Mao, Jiaming Liu, Ruolin Liu, Jingli Wei, Yu-Kai Wang, Yueru Jia, Chenyang Gu, Rui Zhao, Shanghang Zhang, Hao Dong. \\
+    {\small \vpub{IROS 2025 Oral}\enspace \extlink{https://rwor.github.io/}{Project}}
+
+    \item \textit{Imagine2Act: Leveraging Object-Action Motion Consistency from Imagined Goals for Robotic Manipulation}. \\
+    \textbf{Liang Heng}$^*$, Jiadong Xu$^*$, Yiwen Wang$^*$, Xiaoqi Li$^*$, Muhe Cai, Yan Shen, Juan Zhu, Guanghui Ren, Hao Dong. \\
+    {\small \vpub{ICRA 2026}\enspace \extlink{https://sites.google.com/view/imagine2act}{Project}}
+
+    \item \textit{DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations}. \\
+    Han Yang$^*$, Jielin Wu$^*$, \textbf{Liang Heng}$^*$, Xiangrui Jiang, Siqiao Huang, Yide Liu, Guanqi He, Xiaohan Liu. \\
+    {\small \vpre{Preprint 2026}\enspace \extlink{https://dexmimicanything.github.io/}{Project}}
+
+    \item \textit{3DS-VLA: A 3D Spatial-Aware Vision Language Action Model for Robust Multi-Task Manipulation}. \\
+    Xiaoqi Li, \textbf{Liang Heng}, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao Chen, Nuowei Han, Renrui Zhang, Hao Tang, Shanghang Zhang, Hao Dong. \\
+    {\small \vpub{CoRL 2025}\enspace \extlink{https://openreview.net/forum?id=dT45OMevL5}{Paper}}
+
+    \pubitem \textit{MoLe-VLA: Dynamic Layer-Skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation}. \\
+    Rongyu Zhang, Menghang Dong, Yuan Zhang, \textbf{Liang Heng}, Xiaowei Chi, Gaole Dai, Li Du, Dan Wang, Yuan Du, Shanghang Zhang. \\
+    {\small \vpub{AAAI 2026}\enspace \extlink{https://sites.google.com/view/mole-vla}{Project}}
+
+    \item \textit{3DWG: 3D Weakly Supervised Visual Grounding via Category and Instance-Level Alignment}. \\
+    Xiaoqi Li, Jiaming Liu, Nuowei Han, \textbf{Liang Heng}, Yandong Guo, Hao Dong, Yang Liu. \\
+    {\small \vpub{ICRA 2025}\enspace \extlink{https://arxiv.org/abs/2505.01809}{arXiv}}
+
+    \item \textit{Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation}. \\
+    Weiduo Yuan$^*$, Ze Yuan$^*$, Sihan Liu, Jionghao Wang, \textbf{Liang Heng}, Zhenyu Zhao, Yue Wang. \\
+    {\small \vpre{Preprint 2026}\enspace \extlink{https://weiduoyuan.com/spatial-umi-dream/}{Project}}
+
+
+
+    \item \textit{A Self-Correcting Vision-Language-Action Model for Fast and Slow System Manipulation}. \\
+    Chenxuan Li, Jiaming Liu, Guanqun Wang, Xiaoqi Li, Sixiang Chen, \textbf{Liang Heng}, Chuyan Xiong, Jiaxin Ge, Renrui Zhang, Kaichen Zhou, Shanghang Zhang. \\
+    {\small \vpre{Preprint 2024}\enspace \extlink{https://arxiv.org/abs/2405.17418}{arXiv}}
+
+    \item \textit{CrayonRobo: Object-Centric Prompt-Driven Vision-Language-Action Model for Robotic Manipulation}. \\
+    Xiaoqi Li, Lingyun Xu, Mingxu Zhang, Jiaming Liu, Yan Shen, Iaroslav Ponomarenko, Jiahui Xu, \textbf{Liang Heng}, Siyuan Huang, Shanghang Zhang, Hao Dong. \\
+    {\small \vpub{CVPR 2025}\enspace \extlink{https://arxiv.org/abs/2505.02166}{arXiv}}
+
+    \item \textit{SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation}. \\
+    Songlin Wei, Zhenhao Ni, Jie Liu, Zhenyu Zhao, Junjie Ye, Hongyi Jing, Junkai Xia, Xiawei Liu, Michael Leong, \textbf{Liang Heng}, Di Huang, Yue Wang. \\
+    {\small \vpub{CoRL 2026}\enspace \extlink{https://psi-lab.ai/SIMPLE/}{Project}}
+\end{enumerate}
+
+% ==================== SELECTED RESEARCH PROJECTS ====================
+\section{Selected Research Projects}
+
+
+\projheader{ViTacFormer: Cross-Modal Visuo-Tactile Dexterous Manipulation}{\textit{\color{subink}First Author}\enspace \vpub{RSS 2026 Oral}\enspace \extlink{https://roboverseorg.github.io/ViTacFormerPage/}{Project}}
+\begin{itemize}
+    \item Developed a \textbf{cross-modal visuo-tactile manipulation framework} for multi-fingered SharpaWave hands, fusing multi-view vision and high-resolution fingertip touch via cross-attention alongside an autoregressive future tactile prediction head and progressive curriculum training.
+    \item Demonstrated reliable contact-rich control under severe finger self-occlusion on a bimanual SharpaWave platform, achieving a \textbf{95.0\% mean success rate} across four dexterous manipulation tasks (vs.\ 50.0\% for the strongest visuo-tactile baseline) and autonomously completing an 11-stage, 2.5-minute hamburger-making sequence.
+\end{itemize}
+
+\projheader{DexMimicAnything: Generalizable In-Hand Manipulation from Human Demonstrations}{\textit{\color{subink}Co-first Author}\enspace \vpre{Preprint 2026}\enspace \extlink{https://dexmimicanything.github.io/}{Project}}
+\begin{itemize}
+    \item Built \textbf{DexEmpla}, a 40.1-hour human--object interaction dataset tailored for in-hand manipulation, systematically covering rotation, translation, and multi-skill compositions across 34 geometric primitives.
+    \item Trained a unified closed-loop \textbf{hand--object co-tracking policy} via model-based RL with a differentiable world model, combining local object surface encoding and interaction-aware rewards to generalize in-hand skills across shapes without per-object retraining (80.4\% seen / 69.7\% unseen success vs.\ 49.8\% / 32.7\% for the strongest baseline).
+    \item Transferred the policy trained solely on simulated primitives zero-shot to a physical \textbf{Wuji Hand 2} (including mirrored bimanual control), generalizing to six unseen tool-use tasks—hammering, nail pulling, screwdriving, bulb installation, spraying, and wrench turning—with 71.1\% tracking and 80.0\% teleoperation success.
+\end{itemize}
+
+
+\projheader{HumDex: Humanoid Dexterous Manipulation Made Easy}{\textit{\color{subink}First Author}\enspace \vpre{Preprint 2026}\enspace \extlink{https://psi-lab.ai/humdex/}{Project}}
+\begin{itemize}
+    \item Built a \textbf{portable IMU-based whole-body teleoperation system} paired with a learning-based 20-DoF hand retargeting module, cutting demonstration collection time by 26\% while raising teleoperation success from 74.6\% to 91.7\% and enabling occluded tool-use tasks where vision-based tracking failed (0\% $\rightarrow$ 90.0\%).
+    \item Introduced a \textbf{two-stage human-to-robot imitation learning framework} that pretrains on robot-free human motion data and fine-tunes on robot demonstrations, lifting policy success from 57.5\% to 80.0\% and out-of-distribution generalization across unseen positions, objects, and backgrounds to 70.0\% / 66.7\% / 83.3\%.
+\end{itemize}
+
+\projheader{RwoR: Generating Robot Demonstrations from Human Hand Collection}{\textit{\color{subink}First Author}\enspace \vpub{IROS 2025 Oral}\enspace \extlink{https://rwor.github.io/}{Project}}
+\begin{itemize}
+    \item Collected a dataset of 200 paired human-hand and UMI-gripper demonstrations across 60 object instances (25 categories), applying temporal cycle-consistency alignment and stage-aware foreground--background synthesis to train a \textbf{diffusion hand-to-gripper generative model} alongside 6-DoF action extraction.
+    \item Trained manipulation policies solely on generated demonstrations across nine real-robot tasks on Franka FR3, achieving a \textbf{78.0\% mean success rate} (+41.0 percentage points over rule-based baselines, matching the 82.0\% UMI upper bound) and generalizing to unseen action types and object instances.
+\end{itemize}
+
+\projheader{Imagine2Act: Object-Action Motion Consistency from Imagined Goals}{\textit{\color{subink}First Author}\enspace \vpub{ICRA 2026}\enspace \extlink{https://sites.google.com/view/imagine2act}{Project}}
+\begin{itemize}
+    \item Developed a 3D imitation learning framework that reconstructs scene-anchored 3D goal point clouds and enforces \textbf{object--action motion consistency} via transformation priors and soft pose supervision to mitigate generative noise in tight-tolerance manipulation.
+    \item Evaluated across simulation and physical robot benchmarks, reaching \textbf{79.0\% average success} on seven RLBench rearrangement tasks (+10.0 points over the strongest 3D baseline) and 68.0\% on six high-precision real-robot tasks (+25.0 points over 3D Diffuser Actor).
+\end{itemize}
+
+% ==================== HONORS & AWARDS ====================
+\section{Honors \& Awards}
+
+\begin{itemize}
+    \item \textbf{SenseTime Scholarship} {\color{subink}(30 undergraduates nationwide)} \hfill \textit{\color{subink}2026}
+    \item \textbf{Huanyu Exploration Award}, Yuanpei College, Peking University \hfill \textit{\color{subink}2026}
+    \item \textbf{Academic Star of Hope}, Yuanpei College, Peking University \hfill \textit{\color{subink}2026}
+    \item \textbf{Yuanpei Young Scholar}, Peking University \hfill \textit{\color{subink}2025}
+    \item \textbf{Peking University Freshman Scholarship} \hfill \textit{\color{subink}2023}
+    \item \textbf{Gold Medal}, National High School Biology Olympiad (China) \hfill \textit{\color{subink}2022}
+\end{itemize}
+
+% ==================== ACADEMIC SERVICE ====================
+\section{Academic Service}
+\textbf{Conference \& Journal Reviewer:} IEEE ICRA, IEEE/RSJ IROS, CoRL, IEEE RA-L
+
+% ==================== TECHNICAL SKILLS ====================
+\section{Technical Skills}
+
+\begin{tabular}{@{}l@{\hspace{1em}}l@{}}
+\textbf{Robotic Platforms:} & Unitree G1, Wuji \& SharpaWave Hands, Franka FR3, UMI, RealSense, SlimeVR, Manus \\[2.5pt]
+\textbf{Robot Learning:} & World--Action Models, VLMs / VLAs, Imitation Learning, Reinforcement Learning \\[2.5pt]
+\textbf{Simulation \& Systems:} & MuJoCo, Isaac Gym / Lab, RLBench, PyTorch, Python, C/C++, CUDA, Linux, Git
+\end{tabular}
+
+\end{document}
