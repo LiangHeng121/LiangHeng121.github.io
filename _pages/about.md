@@ -146,6 +146,27 @@ Xiaoqi Li, **Liang Heng**, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay loop muted playsinline controls preload="metadata" poster="images/psi01-poster.jpg" width="960" height="540" aria-label="Psi 0.1: five household tasks in one continuous humanoid demonstration at 8x speed"><source src="images/psi01-teaser.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://psi-lab.ai/Psi01/">Watch the demo on the project page.</a></video></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Ψ<sub>0.1</sub>: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
+
+Hongyi Jing<sup>*</sup>, Jionghao Wang<sup>*</sup>, Songlin Wei<sup>*</sup>, Weiduo Yuan, **Liang Heng**, Haoyi Lin, Yunwan Fu, Junsoo Kim, Andrew Park, Xiawei Liu, Muchen Xu, Xin Li, Wenping Wang, Di Huang, Yue Wang
+
+[[Project]](https://psi-lab.ai/Psi01/) [[PDF]](https://arxiv.org/pdf/2612.06431) [[Models]](https://huggingface.co/USC-PSI-Lab/psix-model/tree/main) [[Data]](https://huggingface.co/datasets/USC-PSI-Lab/psix-data)
+
+<details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@misc{jing2026psi01steerablehumanoidvla,
+  title={${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation},
+  author={Hongyi Jing and Jionghao Wang and Songlin Wei and Weiduo Yuan and Liang Heng and Haoyi Lin and Yunwan Fu and Junsoo Kim and Andrew Park and Xiawei Liu and Muchen Xu and Xin Li and Wenping Wang and Di Huang and Yue Wang},
+  year={2026},
+  eprint={2612.06431},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.06431}
+}</pre><button class="copy-bib" onclick="copyBib(this)">Copy</button></details>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/spatial-umi-dream.png' alt="Spatial-UMI-Dream overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
