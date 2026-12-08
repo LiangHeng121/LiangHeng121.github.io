@@ -35,7 +35,7 @@ layout: compress
         if (!lb || !lbImg) return;
         function close() { lb.style.display = 'none'; lbImg.src = ''; }
         Array.prototype.forEach.call(document.querySelectorAll('.paper-box-image img'), function (img) {
-          img.addEventListener('click', function () { lbImg.src = img.src; lb.style.display = 'flex'; });
+          img.addEventListener('click', function () { lbImg.src = img.dataset.full || img.src; lb.style.display = 'flex'; });
         });
         lb.addEventListener('click', close);
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
