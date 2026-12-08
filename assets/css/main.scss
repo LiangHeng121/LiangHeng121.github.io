@@ -84,9 +84,14 @@
             display: block;
         }
         // A fixed-ratio frame prevents media dimensions from shifting the page.
-        // Keep badges outside the crop; only the media itself is cropped.
+        // Videos are composed individually; diagrams must remain fully visible.
         > div { position: relative; display: block; width: 100%; max-width: 400px; aspect-ratio: 16 / 9; }
-        > div > img { position: absolute; inset: 0; }
+        > div > img {
+            position: absolute;
+            inset: 0;
+            object-fit: contain;
+            background: #fff;
+        }
     }
     
     .paper-box-text{

@@ -1,0 +1,33 @@
+# Teaser source audit — 2026-12-08
+
+This pass is local-preview only. Existing HumDex and ViTacFormer framing is unchanged.
+All new MP4s are silent, 768×432, H.264/yuv420p, fast-start, and loaded near the viewport.
+Grid panels keep their own proportions with individually reviewed crops and no added gutters. Short panels freeze at their
+last frame until the longest one ends; the single composited video then loops together.
+Original figures remain in `images/` for later reuse.
+
+| Paper | Source and selection | Result |
+| --- | --- | --- |
+| Imagine2Act | Local `科研/imagine2act/素材/视频素材/真机/`: `loop_001_20250911_095313`, `loop_002_20250822_183858`, `loop_002_20250911_234642`, `loop_007_20250911_213638`, `loop_002_20250908_205337`, `微信视频2025-09-23_123740_387`. Corroborated against the local video ZIP and research-award deck. | All six demo files, full source durations and timing, 3×2. Individual edge crops; no added whitespace. 4.42 s / 0.29 MB. |
+| RwoR | `科研/rwor/camera_ready/RwoR.pptx`, slide 15 execution panels: image83,85,87,89,21,98. Corresponding public project `videos/execu` clips also checked. | Six downstream robot executions only: wiping, unplugging, microwave closing, drawer opening, bowl stacking, pouring. No upstream hand/generated-data panels. 3×2, 12.5 s / 0.41 MB. Fisheye borders belong to the source recordings. |
+| 3DS-VLA | Local `科研/3ds-vla/rlbench video/videos/`: pour_1.mp4, charger_1.mov, open_drawer_1.mov, stack_1.mov, water_1.mov, napkin_1.mov. Eight distinct local tasks were found; six selected for a readable grid. | Six complete real-world demo clips, 3×2. Individual edge crops; no added whitespace. 15.46 s / 0.62 MB. |
+| Spatial-UMI-Dream | [Official project page](https://weiduoyuan.com/spatial-umi-dream/), `assets/real/`: Pick-and-Place, Bimanual Handover, Scan-and-Place, Pack-and-Close, Handover-and-Pour, Table Wiping. | All six real-world demos, two columns × three rows. Crop each source to full width and 60% height starting at 27% height, removing upper wall while keeping the workspace. 33.63 s / 1.00 MB. |
+| SIMPLE A | [Songlin Wei's homepage](https://songlin.github.io/), `/tn/images/simple.webp`: animated WebP, 436×246, 164 frames at 100 ms/frame. | 16.4 s single-task reference; converted to MP4 without changing timing. Local comparison page only. |
+| SIMPLE B | [Official project page](https://psi-lab.ai/SIMPLE/), `assets/SIMPLE_VIDEO_1080p_web_cut.mp4`. Clips: 4.4–6.7, 7.7–8.7, 10.4–13.6, 26.7–27.9 seconds. Avoided transition frames and title cards. | Custom four-scene grid, approximately 3.21 s. Current local homepage choice; A/B comparison also retained. These are short excerpts, not full task executions. Source edit speed preserved, no real-time speed claim. |
+| CrayonRobo | [Official project page](https://sites.google.com/view/crayonrobo), Tasks Execution Demonstration / web-video2.mp4, public Drive ID `1SH1d5jsakM6UqcMmbTJOmy2jc3eDZKaQ`. Execution crops (370×370, y=602): place x=82 and move x=560 at 12–33 s; rotate x=1256 at 26.5–33 s; pick x=214 at 40–54.3 s; push x=774 and pull x=1318 at 48.75–54.25 s. | Six actual robot executions, 3×2; no static prompt row. Whitespace and slide titles removed; source panels cropped individually. 21 s / 0.53 MB. |
+| MoLe-VLA | [Project page](https://sites.google.com/view/mole-vla), official GitHub repository, [first author's homepage](https://rongyu.me/). Public video downloads returned HTTP 404. Expanded local search: research/download filenames, Spotlight, and slide text plus media relationships in research/download PPTX files. Local CV videos inspected as well. Only paper/acceptance files and static paper-summary slides could be attributed to MoLe-VLA. | Keep full static figure with white padding. No verified local demo found in the searched locations; this does not establish that no copy exists elsewhere. |
+| 3DWG | Checked paper/publication sources and local decks; no clearly attributable, useful animated demonstration found. | Keep full static figure with white padding. |
+| SC-VLA | Checked arXiv v2, available local decks, and related author pages/search. Did not find a verified demo source; similar-title papers were excluded. | Keep full static figure with white padding. |
+
+## Reproduction
+
+`scripts/build-gallery-teasers.py` accepts a JSON array with `name`, `cols`, `rows`,
+optional `row_labels`, `fit` (contain or cover), and `clips`. Each clip has `path` plus optional `start`,
+`duration`, `fit` override, and a source-specific `filter`. Spatial-UMI-Dream uses
+a workspace crop; CrayonRobo extracts execution panels from the presentation video.
+Use extracted source media in a temporary directory, never add entire private decks
+or raw research folders to the repository.
+
+PPTX files were inspected as ZIP packages, including slide text and media relationships.
+No original slide decks were edited. The local comparison is rebuilt separately from
+the production homepage and is not a request to publish either variant.
