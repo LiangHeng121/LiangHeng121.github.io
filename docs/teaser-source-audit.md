@@ -15,10 +15,10 @@ Sources are `https://dexmimicanything.github.io/media/reel/` with filenames
 Each panel is independently cropped to fill its cell, without time trimming.
 Shorter panels freeze at their last frame. The old four-panel asset is retained.
 
-WE-Dream's L1 Background panel (middle row, center) now uses the verified dark
-room eggplant-to-transparent-box clip `1A0cNH5mk4Q0aGpzzk2-B83l6FYv_pgrY`
-from the official project's `assets/media/hd1080/` directory, replacing the
-daytime outdoor pick-and-place clip. L1 order remains Position / Background /
+WE-Dream's L1 Background panel (middle row, center) is restored to the daytime
+pick-and-place clip `1Nk899bxYjRCQK4nlhAIIwnQcPGMh8wut` from the official
+project's `assets/media/hd1080/` directory. The nighttime variant was rejected
+after preview. L1 order remains Position / Background /
 Object, and the whole-grid loop stays 49 seconds.
 
 | Paper | Source and selection | Result |
