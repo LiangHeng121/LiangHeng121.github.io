@@ -38,7 +38,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 <sup>*</sup> Equal contribution.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/we-dream-grid.mp4?v=20261208-l1-order" poster="images/we-dream-grid-poster.jpg?v=20261208-l1-order" width="768" height="432" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video><span class="we-level we-level-id">ID</span><span class="we-level we-level-l1">L1</span><span class="we-level we-level-l2">L2</span></div><noscript><a href="images/we-dream-grid.mp4">Play WE-Dream teaser</a></noscript></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/we-dream-grid.mp4?v=20261208-l1-night" poster="images/we-dream-grid-poster.jpg?v=20261208-l1-night" width="768" height="432" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video><span class="we-level we-level-id">ID</span><span class="we-level we-level-l1">L1</span><span class="we-level we-level-l2">L2</span></div><noscript><a href="images/we-dream-grid.mp4">Play WE-Dream teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
@@ -59,7 +59,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/dexmimicanything-grid.mp4?v=20261208b" poster="images/dexmimicanything-grid-poster.jpg" width="768" height="432" aria-label="DexMimicAnything: four demos showing nail pulling, screwdriver, light bulb, and T-handle wrench manipulation"><a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div><noscript><a href="images/dexmimicanything-grid.mp4">Play DexMimicAnything teaser</a></noscript></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/dexmimicanything-six-grid-teaser.mp4?v=20261208-six" poster="images/dexmimicanything-six-grid-poster.webp?v=20261208-six" width="768" height="432" aria-label="DexMimicAnything: six complete demos showing nail driving, nail pulling, screwdriver, light bulb, spray bottle, and T-handle wrench manipulation"><a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div><noscript><a href="images/dexmimicanything-six-grid-teaser.mp4">Play DexMimicAnything teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations](https://arxiv.org/abs/2611.39288)

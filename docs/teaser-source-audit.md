@@ -6,6 +6,21 @@ Grid panels keep their own proportions with individually reviewed crops and no a
 last frame until the longest one ends; the single composited video then loops together.
 Original figures remain in `images/` for later reuse.
 
+Latest approved update: DMA uses all six complete official hero-reel takes in a
+3×2 grid (drive nail, pull nail, screwdriver, light bulb, spray bottle, T-wrench).
+Sources are `https://dexmimicanything.github.io/media/reel/` with filenames
+`hammer_drive_nail`, `hammer_pull_nail`, `screwdriver_tighten`, `lightbulb_install`,
+`spray_bottle_water`, and `t_wrench_tighten` (`.mp4`). Original durations are
+16.7, 26.0, 36.2, 53.7, 37.7, and 34.2 seconds; the grid loops at 53.708 s.
+Each panel is independently cropped to fill its cell, without time trimming.
+Shorter panels freeze at their last frame. The old four-panel asset is retained.
+
+WE-Dream's L1 Background panel (middle row, center) now uses the verified dark
+room eggplant-to-transparent-box clip `1A0cNH5mk4Q0aGpzzk2-B83l6FYv_pgrY`
+from the official project's `assets/media/hd1080/` directory, replacing the
+daytime outdoor pick-and-place clip. L1 order remains Position / Background /
+Object, and the whole-grid loop stays 49 seconds.
+
 | Paper | Source and selection | Result |
 | --- | --- | --- |
 | WE-Dream | Retained the other eight clips and replaced L1 Object clip `1-3S8YYjZ0_imamr7krqrBx0OlvdZ_-VW` (62.17 s) with official project clip `1kjUH8ifiIQBKAMAzi2xu2NLP50AHp8ZT` (41.08 s), a complete new-object shoe/slipper task. | ID/L1/L2 still have three clips each. L1 left-to-right order is Position, Background, Object (second and third exchanged at user request). Whole-grid cycle reduced from 62.67 s to 49 s; original playback speed, freeze-at-end behavior, framing, and CSS corner labels retained. |
