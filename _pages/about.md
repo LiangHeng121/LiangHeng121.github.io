@@ -25,8 +25,8 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 
 # 🔥 News
-- *2026.12.08*: &nbsp;🚀 <a href='https://yuewangwe.github.io/WE-Dream/'>WE-Dream</a> is released!
-- *2026.12.01*: &nbsp;🚀 <a href='https://dexmimicanything.github.io/'>DexMimicAnything</a> is released!
+- *2026.12*: &nbsp;🚀 <a href='https://yuewangwe.github.io/WE-Dream/'>WE-Dream</a> is released!
+- *2026.12*: &nbsp;🚀 <a href='https://dexmimicanything.github.io/'>DexMimicAnything</a> is released!
 - *2026.04*: &nbsp;🎉🎉 <a href='https://roboverseorg.github.io/ViTacFormerPage/'>ViTacFormer</a> is accepted by RSS 2026 (Oral).
 - *2026.01*: &nbsp;🎉🎉 <a href='https://sites.google.com/view/imagine2act'>Imagine2Act</a> is accepted by ICRA 2026.
 - *2025.08*: &nbsp;🎉🎉 <a href='https://openreview.net/forum?id=dT45OMevL5'>3DS-VLA</a> is accepted by CoRL 2025.
@@ -36,14 +36,14 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 <sup>*</sup> Equal contribution.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay loop muted playsinline controls preload="metadata" poster="images/we-dream-grid-poster.jpg" width="960" height="540" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><source src="images/we-dream-grid.mp4" type="video/mp4"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/we-dream-grid.mp4?v=20261208b" poster="images/we-dream-grid-poster.jpg?v=20261208b" width="768" height="432" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video><span class="we-level we-level-id">ID</span><span class="we-level we-level-l1">L1</span><span class="we-level we-level-l2">L2</span><button class="teaser-toggle" type="button" aria-label="Play WE-Dream teaser">Play</button></div><noscript><a href="images/we-dream-grid.mp4">Play WE-Dream teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
 
 **Liang Heng**<sup>*</sup>, Boqian Li<sup>*</sup>, Weiduo Yuan<sup>*</sup>, Hongyi Jing, Songlin Wei, Jionghao Wang, Xiawei Liu, Muchen Xu, Haoyi Lin, Henghui Bao, Haonan Chang, Di Huang, Yue Wang
 
-[[arXiv]](https://arxiv.org/abs/2612.10741) [[Project]](https://yuewangwe.github.io/WE-Dream/) [[Code]](https://github.com/YueWangWE/WE-Dream)
+[[arXiv]](https://arxiv.org/abs/2612.10741) [[Project]](https://yuewangwe.github.io/WE-Dream/) [[Code]](https://github.com/YueWangWE/WE-Dream) [[Models]](https://huggingface.co/collections/we-dream/we-dream-models-6aefa87e77183066b341aabe) [[Data]](https://huggingface.co/collections/we-dream/we-dream-datasets-6aefa87f87f725ebce22448b)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@misc{heng2026wedreamgeneralizablehumanoidworldaction,
   title={WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention},
@@ -57,7 +57,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay loop muted playsinline controls preload="metadata" poster="images/dexmimicanything-grid-poster.jpg" width="960" height="540" aria-label="DexMimicAnything: four demos showing nail pulling, screwdriver, light bulb, and T-handle wrench manipulation"><source src="images/dexmimicanything-grid.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/dexmimicanything-grid.mp4?v=20261208b" poster="images/dexmimicanything-grid-poster.jpg" width="768" height="432" aria-label="DexMimicAnything: four demos showing nail pulling, screwdriver, light bulb, and T-handle wrench manipulation"><a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video><button class="teaser-toggle" type="button" aria-label="Play DexMimicAnything teaser">Play</button></div><noscript><a href="images/dexmimicanything-grid.mp4">Play DexMimicAnything teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations](https://arxiv.org/abs/2611.39288)
@@ -169,7 +169,7 @@ Xiaoqi Li, **Liang Heng**, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay loop muted playsinline controls preload="metadata" poster="images/psi01-poster.jpg" width="960" height="540" aria-label="Psi 0.1: five household tasks in one continuous humanoid demonstration at 8x speed"><source src="images/psi01-teaser.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://psi-lab.ai/Psi01/">Watch the demo on the project page.</a></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/psi01-teaser.mp4?v=20261208b" poster="images/psi01-poster.jpg" width="768" height="432" aria-label="Psi 0.1: five household tasks in one continuous humanoid demonstration at 8x speed"><a href="https://psi-lab.ai/Psi01/">Watch the demo on the project page.</a></video><button class="teaser-toggle" type="button" aria-label="Play Psi 0.1 teaser">Play</button></div><noscript><a href="images/psi01-teaser.mp4">Play Psi 0.1 teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Ψ<sub>0.1</sub>: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
