@@ -25,6 +25,8 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 
 # 🔥 News
+- *2026.12.08*: &nbsp;🚀 <a href='https://yuewangwe.github.io/WE-Dream/'>WE-Dream</a> is released!
+- *2026.12.01*: &nbsp;🚀 <a href='https://dexmimicanything.github.io/'>DexMimicAnything</a> is released!
 - *2026.04*: &nbsp;🎉🎉 <a href='https://roboverseorg.github.io/ViTacFormerPage/'>ViTacFormer</a> is accepted by RSS 2026 (Oral).
 - *2026.01*: &nbsp;🎉🎉 <a href='https://sites.google.com/view/imagine2act'>Imagine2Act</a> is accepted by ICRA 2026.
 - *2025.08*: &nbsp;🎉🎉 <a href='https://openreview.net/forum?id=dT45OMevL5'>3DS-VLA</a> is accepted by CoRL 2025.
@@ -34,6 +36,27 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 <sup>*</sup> Equal contribution.
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay loop muted playsinline controls preload="metadata" poster="images/we-dream-grid-poster.jpg" width="960" height="540" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><source src="images/we-dream-grid.mp4" type="video/mp4"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video></div></div>
+<div class='paper-box-text' markdown="1">
+
+[WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
+
+**Liang Heng**<sup>*</sup>, Boqian Li<sup>*</sup>, Weiduo Yuan<sup>*</sup>, Hongyi Jing, Songlin Wei, Jionghao Wang, Xiawei Liu, Muchen Xu, Haoyi Lin, Henghui Bao, Haonan Chang, Di Huang, Yue Wang
+
+[[arXiv]](https://arxiv.org/abs/2612.10741) [[Project]](https://yuewangwe.github.io/WE-Dream/) [[Code]](https://github.com/YueWangWE/WE-Dream)
+
+<details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@misc{heng2026wedreamgeneralizablehumanoidworldaction,
+  title={WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention},
+  author={Liang Heng and Boqian Li and Weiduo Yuan and Hongyi Jing and Songlin Wei and Jionghao Wang and Xiawei Liu and Muchen Xu and Haoyi Lin and Henghui Bao and Haonan Chang and Di Huang and Yue Wang},
+  year={2026},
+  eprint={2612.10741},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.10741}
+}</pre><button class="copy-bib" onclick="copyBib(this)">Copy</button></details>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><video autoplay loop muted playsinline controls preload="metadata" poster="images/dexmimicanything-grid-poster.jpg" width="960" height="540" aria-label="DexMimicAnything: four demos showing nail pulling, screwdriver, light bulb, and T-handle wrench manipulation"><source src="images/dexmimicanything-grid.mp4" type="video/mp4">Your browser does not support embedded video. <a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -41,7 +64,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangrui Jiang, Siqiao Huang, Yide Liu, Guanqi He, Xiaohan Liu
 
-[[Project]](https://dexmimicanything.github.io/) [[PDF]](https://arxiv.org/pdf/2611.39288)
+[[arXiv]](https://arxiv.org/abs/2611.39288) [[Project]](https://dexmimicanything.github.io/)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@misc{yang2026dexmimicanythinglearninggeneralizableinhand,
   title={DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations},
@@ -62,7 +85,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 
 **Liang Heng**<sup>*</sup>, Yihe Tang<sup>*</sup>, Jiajun Xu, Henghui Bao, Di Huang, Yue Wang
 
-[[Project]](https://psi-lab.ai/humdex/) [[PDF]](https://arxiv.org/pdf/2603.12260) [[Code]](https://github.com/physical-superintelligence-lab/humdex)
+[[arXiv]](https://arxiv.org/abs/2603.12260) [[Project]](https://psi-lab.ai/humdex/) [[Code]](https://github.com/physical-superintelligence-lab/humdex)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@article{heng2026humdex,
   title={Humdex: Humanoid dexterous manipulation made easy},
@@ -80,7 +103,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 
 **Liang Heng**<sup>*</sup>, Haoran Geng<sup>*</sup>, Kaifeng Zhang, Pieter Abbeel, Jitendra Malik
 
-[[Project]](https://roboverseorg.github.io/ViTacFormerPage/) [[PDF]](https://arxiv.org/pdf/2506.15953) [[Code]](https://github.com/RoboVerseOrg/ViTacFormer) [[X]](https://x.com/HaoranGeng2/status/1942603430750756896)
+[[arXiv]](https://arxiv.org/abs/2506.15953) [[Project]](https://roboverseorg.github.io/ViTacFormerPage/) [[Code]](https://github.com/RoboVerseOrg/ViTacFormer) [[X]](https://x.com/HaoranGeng2/status/1942603430750756896)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@article{heng2025vitacformer,
   title={ViTacFormer: Learning cross-modal representation for visuo-tactile dexterous manipulation},
@@ -98,7 +121,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 
 **Liang Heng**<sup>*</sup>, Jiadong Xu<sup>*</sup>, Yiwen Wang<sup>*</sup>, Xiaoqi Li<sup>*</sup>, Muhe Cai, Yan Shen, Juan Zhu, Guanghui Ren, Hao Dong
 
-[[Project]](https://sites.google.com/view/imagine2act) [[PDF]](https://arxiv.org/pdf/2509.17125) [[Code]](https://github.com/LiangHeng121/Imagine2Act)
+[[arXiv]](https://arxiv.org/abs/2509.17125) [[Project]](https://sites.google.com/view/imagine2act) [[Code]](https://github.com/LiangHeng121/Imagine2Act)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@article{heng2025imagine2act,
   title={Imagine2Act: Leveraging Object-Action Motion Consistency from Imagined Goals for Robotic Manipulation},
@@ -116,7 +139,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 
 **Liang Heng**<sup>*</sup>, Xiaoqi Li<sup>*</sup>, Shangqing Mao, Jiaming Liu, Ruolin Liu, Jingli Wei, Yu-Kai Wang, Yueru Jia, Chenyang Gu, Rui Zhao, Shanghang Zhang, Hao Dong
 
-[[Project]](https://rwor.github.io/) [[PDF]](https://arxiv.org/pdf/2507.03930)
+[[arXiv]](https://arxiv.org/abs/2507.03930) [[Project]](https://rwor.github.io/)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@inproceedings{heng2025rwor,
   title={Rwor: Generating robot demonstrations from human hand collection for policy learning without robot},
@@ -136,7 +159,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 
 Xiaoqi Li, **Liang Heng**, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao Chen, Nuowei Han, Renrui Zhang, Hao Tang, Shanghang Zhang, Hao Dong
 
-[[PDF]](https://openreview.net/forum?id=dT45OMevL5) [[Code]](https://github.com/clorislili/3ds-vla)
+[[Paper]](https://openreview.net/forum?id=dT45OMevL5) [[Code]](https://github.com/clorislili/3ds-vla)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@inproceedings{li20253ds,
   title={3ds-vla: A 3d spatial-aware vision language action model for robust multi-task manipulation},
@@ -153,7 +176,7 @@ Xiaoqi Li, **Liang Heng**, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao
 
 Hongyi Jing<sup>*</sup>, Jionghao Wang<sup>*</sup>, Songlin Wei<sup>*</sup>, Weiduo Yuan, **Liang Heng**, Haoyi Lin, Yunwan Fu, Junsoo Kim, Andrew Park, Xiawei Liu, Muchen Xu, Xin Li, Wenping Wang, Di Huang, Yue Wang
 
-[[Project]](https://psi-lab.ai/Psi01/) [[PDF]](https://arxiv.org/pdf/2612.06431) [[Models]](https://huggingface.co/USC-PSI-Lab/psix-model/tree/main) [[Data]](https://huggingface.co/datasets/USC-PSI-Lab/psix-data)
+[[arXiv]](https://arxiv.org/abs/2612.06431) [[Project]](https://psi-lab.ai/Psi01/) [[Models]](https://huggingface.co/USC-PSI-Lab/psix-model/tree/main) [[Data]](https://huggingface.co/datasets/USC-PSI-Lab/psix-data)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@misc{jing2026psi01steerablehumanoidvla,
   title={${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation},
@@ -174,7 +197,7 @@ Hongyi Jing<sup>*</sup>, Jionghao Wang<sup>*</sup>, Songlin Wei<sup>*</sup>, Wei
 
 Weiduo Yuan<sup>*</sup>, Ze Yuan<sup>*</sup>, Sihan Liu<sup>*</sup>, Jionghao Wang, **Liang Heng**, Zhenyu Zhao, Yue Wang
 
-[[Project]](https://weiduoyuan.com/spatial-umi-dream/) [[PDF]](https://arxiv.org/pdf/2611.07229) [[Code]](https://github.com/Yewandou7/spatial_umi_dream) [[Benchmark]](https://github.com/ZeYuan06/RoboTwin-UMI)
+[[arXiv]](https://arxiv.org/abs/2611.07229) [[Project]](https://weiduoyuan.com/spatial-umi-dream/) [[Code]](https://github.com/Yewandou7/spatial_umi_dream) [[Benchmark]](https://github.com/ZeYuan06/RoboTwin-UMI)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@misc{yuan2026spatialumidreamscalingworldaction,
   title={Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation},
@@ -195,7 +218,7 @@ Weiduo Yuan<sup>*</sup>, Ze Yuan<sup>*</sup>, Sihan Liu<sup>*</sup>, Jionghao Wa
 
 Songlin Wei<sup>*</sup>, Zhenhao Ni<sup>*</sup>, Jie Liu<sup>*</sup>, Zhenyu Zhao<sup>*</sup>, Junjie Ye, Hongyi Jing, Junkai Xia, Xiawei Liu, Michael Leong, **Liang Heng**, Di Huang, Yue Wang
 
-[[Project]](https://psi-lab.ai/SIMPLE/) [[PDF]](https://arxiv.org/pdf/2606.08278) [[Code]](https://github.com/physical-superintelligence-lab/SIMPLE)
+[[arXiv]](https://arxiv.org/abs/2606.08278) [[Project]](https://psi-lab.ai/SIMPLE/) [[Code]](https://github.com/physical-superintelligence-lab/SIMPLE)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@article{wei2026simple,
   title={SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation},
@@ -213,7 +236,7 @@ Songlin Wei<sup>*</sup>, Zhenhao Ni<sup>*</sup>, Jie Liu<sup>*</sup>, Zhenyu Zha
 
 Rongyu Zhang<sup>*</sup>, Menghang Dong<sup>*</sup>, Yuan Zhang, **Liang Heng**, Xiaowei Chi, Gaole Dai, Li Du, Dan Wang, Yuan Du, Shanghang Zhang
 
-[[Project]](https://sites.google.com/view/mole-vla) [[PDF]](https://arxiv.org/pdf/2503.20384) [[Code]](https://github.com/RoyZry98/MoLe-VLA-Pytorch)
+[[arXiv]](https://arxiv.org/abs/2503.20384) [[Project]](https://sites.google.com/view/mole-vla) [[Code]](https://github.com/RoyZry98/MoLe-VLA-Pytorch)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@inproceedings{zhang2026mole,
   title={Mole-vla: Dynamic layer-skipping vision language action model via mixture-of-layers for efficient robot manipulation},
@@ -234,7 +257,7 @@ Rongyu Zhang<sup>*</sup>, Menghang Dong<sup>*</sup>, Yuan Zhang, **Liang Heng**,
 
 Xiaoqi Li, Lingyun Xu, Mingxu Zhang, Jiaming Liu, Yan Shen, Iaroslav Ponomarenko, Jiahui Xu, **Liang Heng**, Siyuan Huang, Shanghang Zhang, Hao Dong
 
-[[PDF]](https://www.arxiv.org/pdf/2505.02166) [[Code]](https://github.com/clorislili/CrayonRobo)
+[[arXiv]](https://www.arxiv.org/abs/2505.02166) [[Code]](https://github.com/clorislili/CrayonRobo)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@article{li2025crayonrobo,
   title={Crayonrobo: Object-centric prompt-driven vision-language-action model for robotic manipulation},
@@ -252,7 +275,7 @@ Xiaoqi Li, Lingyun Xu, Mingxu Zhang, Jiaming Liu, Yan Shen, Iaroslav Ponomarenko
 
 Xiaoqi Li, Jiaming Liu, Nuowei Han, **Liang Heng**, Yandong Guo, Hao Dong, Yang Liu
 
-[[PDF]](https://www.arxiv.org/pdf/2505.01809)
+[[arXiv]](https://www.arxiv.org/abs/2505.01809)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@inproceedings{li20253dwg,
   title={3dwg: 3d weakly supervised visual grounding via category and instance-level alignment},
@@ -272,7 +295,7 @@ Xiaoqi Li, Jiaming Liu, Nuowei Han, **Liang Heng**, Yandong Guo, Hao Dong, Yang 
 
 Chenxuan Li<sup>*</sup>, Jiaming Liu<sup>*</sup>, Guanqun Wang<sup>*</sup>, Xiaoqi Li, Sixiang Chen, **Liang Heng**, Chuyan Xiong, Jiaxin Ge, Renrui Zhang, Kaichen Zhou, Shanghang Zhang
 
-[[PDF]](https://arxiv.org/pdf/2405.17418)
+[[arXiv]](https://arxiv.org/abs/2405.17418)
 
 <details class="cite-box" markdown="0"><summary>Cite (BibTeX)</summary><pre class="bibtex">@article{li2024self,
   title={A Self-Correcting Vision-Language-Action Model for Fast and Slow System Manipulation},

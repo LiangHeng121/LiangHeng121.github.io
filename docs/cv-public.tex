@@ -117,6 +117,9 @@
 
 \begin{enumerate}[label={[\arabic*]}]
 \sloppy
+    \item \textit{WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention}. \\
+    \textbf{Liang Heng}$^*$, Boqian Li$^*$, Weiduo Yuan$^*$, Hongyi Jing, Songlin Wei, Jionghao Wang, Xiawei Liu, Muchen Xu, Haoyi Lin, Henghui Bao, Haonan Chang, Di Huang, Yue Wang. \\
+    {\small \vpre{Preprint 2026}\enspace \extlink{https://arxiv.org/abs/2612.10741}{arXiv}\enspace \extlink{https://yuewangwe.github.io/WE-Dream/}{Project}}
 
 
     \item \textit{ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation}. \\
@@ -153,6 +156,10 @@
     Xiaoqi Li, Jiaming Liu, Nuowei Han, \textbf{Liang Heng}, Yandong Guo, Hao Dong, Yang Liu. \\
     {\small \vpub{ICRA 2025}\enspace \extlink{https://arxiv.org/abs/2505.01809}{arXiv}}
 
+    \item \textit{$\Psi_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation}. \\
+    Hongyi Jing$^*$, Jionghao Wang$^*$, Songlin Wei$^*$, Weiduo Yuan, \textbf{Liang Heng}, Haoyi Lin, Yunwan Fu, Junsoo Kim, Andrew Park, Xiawei Liu, Muchen Xu, Xin Li, Wenping Wang, Di Huang, Yue Wang. \\
+    {\small \vpre{Preprint 2026}\enspace \extlink{https://arxiv.org/abs/2612.06431}{arXiv}\enspace \extlink{https://psi-lab.ai/Psi01/}{Project}}
+
     \item \textit{Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation}. \\
     Weiduo Yuan$^*$, Ze Yuan$^*$, Sihan Liu, Jionghao Wang, \textbf{Liang Heng}, Zhenyu Zhao, Yue Wang. \\
     {\small \vpre{Preprint 2026}\enspace \extlink{https://weiduoyuan.com/spatial-umi-dream/}{Project}}
@@ -174,6 +181,13 @@
 
 % ==================== SELECTED RESEARCH PROJECTS ====================
 \section{Selected Research Projects}
+
+\projheader{WE-Dream: Generalizable Humanoid World-Action Models}{\textit{\color{subink}Co-first Author}\enspace \vpre{Preprint 2026}\enspace \extlink{https://arxiv.org/abs/2612.10741}{arXiv}\enspace \extlink{https://yuewangwe.github.io/WE-Dream/}{Project}}
+\begin{itemize}
+    \item Developed a \textbf{16B-parameter humanoid world-action model} that transfers experience from up to 10K hours of human egocentric video to whole-body control through latent-action pretraining.
+    \item Introduced routed attention for \textbf{action-only inference}, supporting a continuous 30 Hz action stream on one RTX 5090 at approximately 260 ms inference latency with FP8 quantization and real-time chunking.
+    \item Evaluated one generalist Unitree G1 policy across nine household tasks and ID/L1/L2 settings, improving success over the strongest external baseline in each setting by \textbf{42.2 / 51.7 / 65.0 percentage points}.
+\end{itemize}
 
 
 \projheader{ViTacFormer: Cross-Modal Visuo-Tactile Dexterous Manipulation}{\textit{\color{subink}First Author}\enspace \vpub{RSS 2026 Oral}\enspace \extlink{https://roboverseorg.github.io/ViTacFormerPage/}{Project}}
