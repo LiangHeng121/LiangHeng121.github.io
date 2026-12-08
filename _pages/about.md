@@ -38,7 +38,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 <sup>*</sup> Equal contribution.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/we-dream-grid.mp4?v=20261208e" poster="images/we-dream-grid-poster.jpg?v=20261208e" width="768" height="432" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video><span class="we-level we-level-id">ID</span><span class="we-level we-level-l1">L1</span><span class="we-level we-level-l2">L2</span></div><noscript><a href="images/we-dream-grid.mp4">Play WE-Dream teaser</a></noscript></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/we-dream-grid.mp4?v=20261208-short-l1" poster="images/we-dream-grid-poster.jpg?v=20261208-short-l1" width="768" height="432" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video><span class="we-level we-level-id">ID</span><span class="we-level we-level-l1">L1</span><span class="we-level we-level-l2">L2</span></div><noscript><a href="images/we-dream-grid.mp4">Play WE-Dream teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
