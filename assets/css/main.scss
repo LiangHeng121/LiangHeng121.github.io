@@ -58,23 +58,6 @@
 .we-level-id { top: 3%; color: #43658b; background: #e5eff7; }
 .we-level-l1 { top: 36.333%; color: #75638f; background: #eee5f5; }
 .we-level-l2 { top: 69.666%; color: #4c7575; background: #e3f1e9; }
-.teaser-toggle {
-    position: absolute;
-    right: 6px;
-    bottom: 6px;
-    z-index: 2;
-    padding: 3px 8px;
-    border: 1px solid rgba(255, 255, 255, .8);
-    border-radius: 999px;
-    background: rgba(255, 255, 255, .9);
-    color: #24445b;
-    font: 600 10px/1.5 Arial, sans-serif;
-    cursor: pointer;
-}
-.teaser-frame.is-playing .teaser-toggle { opacity: 0; }
-.teaser-frame:hover .teaser-toggle,
-.teaser-frame:focus-within .teaser-toggle { opacity: 1; }
-.teaser-toggle:focus-visible { outline: 2px solid #4d8cba; outline-offset: 2px; }
 
 .paper-box {
     display: flex;

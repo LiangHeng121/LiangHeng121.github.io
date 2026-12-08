@@ -3,38 +3,11 @@
   "use strict";
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   var states = Array.prototype.map.call(document.querySelectorAll("video.paper-teaser"), function (video) {
-    var frame = video.closest(".teaser-frame");
-    var button = frame.querySelector(".teaser-toggle");
-    var name = button.getAttribute("aria-label").replace(/^Play /, "");
-    var state = { video: video, visible: false, userPaused: false, userStarted: false };
+    var state = { video: video, visible: false };
     video.muted = true;
     video.defaultMuted = true;
-    function updateButton() {
-      var playing = !video.paused;
-      frame.classList.toggle("is-playing", playing);
-      button.textContent = playing ? "Pause" : "Play";
-      button.setAttribute("aria-label", (playing ? "Pause " : "Play ") + name);
-    }
-    button.addEventListener("click", function () {
-      if (!video.paused) {
-        state.userPaused = true;
-        video.pause();
-      } else {
-        state.userPaused = false;
-        state.userStarted = true;
-        load(state);
-        play(state);
-      }
-    });
-    video.addEventListener("play", updateButton);
-    video.addEventListener("pause", updateButton);
     video.addEventListener("playing", function () {
-      if (!state.visible || document.hidden || state.userPaused) video.pause();
-    });
-    video.addEventListener("error", function () {
-      // Keep a visible, usable control if a browser cannot autoplay or decode.
-      video.controls = true;
-      updateButton();
+      if (!state.visible || document.hidden || reducedMotion.matches) video.pause();
     });
     return state;
   });
@@ -46,10 +19,10 @@
   }
   function play(state) {
     var result = state.video.play();
-    if (result && result.catch) result.catch(function () { /* Play button remains available. */ });
+    if (result && result.catch) result.catch(function () { /* Keep the poster if autoplay is blocked. */ });
   }
   function sync(state) {
-    if (state.visible && !document.hidden && !state.userPaused && (!reducedMotion.matches || state.userStarted)) {
+    if (state.visible && !document.hidden && !reducedMotion.matches) {
       load(state);
       play(state);
     } else {
@@ -86,5 +59,7 @@
     checkVisible();
   }
   document.addEventListener("visibilitychange", function () { states.forEach(sync); });
+  // Some browsers unlock muted playback only after the first user gesture.
+  document.addEventListener("pointerdown", function () { states.forEach(sync); }, { once: true });
   if (reducedMotion.addEventListener) reducedMotion.addEventListener("change", function () { states.forEach(sync); });
 })();
