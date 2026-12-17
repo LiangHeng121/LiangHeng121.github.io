@@ -171,7 +171,7 @@ Xiaoqi Li, **Liang Heng**, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/psi01-teaser.mp4?v=20261208b" poster="images/psi01-poster.jpg" width="768" height="432" aria-label="Psi 0.1: five household tasks in one continuous humanoid demonstration at 8x speed"><a href="https://psi-lab.ai/Psi01/">Watch the demo on the project page.</a></video></div><noscript><a href="images/psi01-teaser.mp4">Play Psi 0.1 teaser</a></noscript></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/psi01-teaser.mp4?v=20261208b" poster="images/psi01-poster.jpg" width="768" height="432" aria-label="Psi 0.1: five household tasks in one continuous humanoid demonstration at 8x speed"><a href="https://psi-lab.ai/Psi01/">Watch the demo on the project page.</a></video></div><noscript><a href="images/psi01-teaser.mp4">Play Psi 0.1 teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Ψ<sub>0.1</sub>: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
