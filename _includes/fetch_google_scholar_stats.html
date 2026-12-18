@@ -7,20 +7,49 @@
         {% endif %}
         var localUrl = '{{ "/google-scholar-stats/gs_data.json" | relative_url }}';
 
+        function titleKey(title) {
+            // Scholar sometimes drops the math prefix in "Ψ0.1: A Steerable ...".
+            return (title || '').normalize('NFKC').toLowerCase()
+                .replace(/^\s*(?:ψ|psi)\s*0\.1\s*:/, '')
+                .replace(/[^\p{L}\p{N}]/gu, '');
+        }
+
         function render(data) {
-            var totalCit = document.getElementById('total_cit');
-            if (totalCit) { totalCit.innerHTML = data['citedby']; }
-            var citationEles = document.getElementsByClassName('show_paper_citations');
-            Array.prototype.forEach.call(citationEles, function (element) {
-                var paperId = element.getAttribute('data');
-                var pub = data['publications'][paperId];
-                if (pub) { element.innerHTML = pub['num_citations']; }
+            const total = document.getElementById('total_cit');
+            if (total) total.textContent = data.citedby;
+
+            // Scholar may change IDs when records are merged. Only trust unique titles.
+            const byTitle = new Map();
+            for (const paper of Object.values(data.publications)) {
+                const key = titleKey(paper.title);
+                if (key) byTitle.set(key, byTitle.has(key) ? null : paper);
+            }
+
+            document.querySelectorAll('.paper-box').forEach(function (box) {
+                const frame = box.querySelector('.paper-box-image > div');
+                const title = box.querySelector('.paper-box-text a');
+                const paper = data.publications[box.dataset.scholarId] ||
+                    (title && byTitle.get(titleKey(title.textContent)));
+                if (!frame || !paper || !(paper.num_citations > 0)) return;
+
+                const badge = document.createElement('div');
+                badge.className = 'cit-badge';
+                badge.title = 'Google Scholar citations';
+                badge.innerHTML = '<i class="fas fa-quote-right" aria-hidden="true"></i> ';
+                badge.append(String(paper.num_citations));
+                frame.appendChild(badge);
             });
         }
 
         // Try the live (deployed) stats first; fall back to the local snapshot
         // so the homepage still shows numbers before the GitHub Action has run.
-        $.getJSON(primaryUrl, render).fail(function () {
+        $.ajax({ url: primaryUrl, dataType: 'json', timeout: 8000 }).done(function (data) {
+            if (data && data.publications && Object.keys(data.publications).length) {
+                render(data);
+            } else {
+                $.getJSON(localUrl, render);
+            }
+        }).fail(function () {
             $.getJSON(localUrl, render);
         });
     })

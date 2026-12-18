@@ -38,7 +38,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 
 <sup>*</sup> Equal contribution.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/we-dream-grid.mp4?v=20261208-l1-day-restored" poster="images/we-dream-grid-poster.jpg?v=20261208-l1-day-restored" width="768" height="432" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video><span class="we-level we-level-id">ID</span><span class="we-level we-level-l1">L1</span><span class="we-level we-level-l2">L2</span></div><noscript><a href="images/we-dream-grid.mp4">Play WE-Dream teaser</a></noscript></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:aqlVkmm33-oC'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/we-dream-grid.mp4?v=20261208-l1-day-restored" poster="images/we-dream-grid-poster.jpg?v=20261208-l1-day-restored" width="768" height="432" aria-label="WE-Dream nine demonstrations: ID, L1, and L2 with three tasks each"><a href="https://yuewangwe.github.io/WE-Dream/">Watch the demos on the project page.</a></video><span class="we-level we-level-id">ID</span><span class="we-level we-level-l1">L1</span><span class="we-level we-level-l2">L2</span></div><noscript><a href="images/we-dream-grid.mp4">Play WE-Dream teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
@@ -59,7 +59,7 @@ I am applying for PhD programs in the 2026–2027 cycle (Fall 2027 admission).
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/dexmimicanything-six-grid-teaser.mp4?v=20261208-six" poster="images/dexmimicanything-six-grid-poster.webp?v=20261208-six" width="768" height="432" aria-label="DexMimicAnything: six complete demos showing nail driving, nail pulling, screwdriver, light bulb, spray bottle, and T-handle wrench manipulation"><a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div><noscript><a href="images/dexmimicanything-six-grid-teaser.mp4">Play DexMimicAnything teaser</a></noscript></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:M3ejUd6NZC8C'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/dexmimicanything-six-grid-teaser.mp4?v=20261208-six" poster="images/dexmimicanything-six-grid-poster.webp?v=20261208-six" width="768" height="432" aria-label="DexMimicAnything: six complete demos showing nail driving, nail pulling, screwdriver, light bulb, spray bottle, and T-handle wrench manipulation"><a href="https://dexmimicanything.github.io/">Watch the demo on the project page.</a></video></div><noscript><a href="images/dexmimicanything-six-grid-teaser.mp4">Play DexMimicAnything teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations](https://arxiv.org/abs/2611.39288)
@@ -80,7 +80,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/humdex-teaser.mp4?v=20261208-framing" poster="images/humdex-poster.webp?v=20261208-framing" width="768" height="432" aria-label="HumDex: five individually framed demonstrations at 3x speed"></video></div><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:WF5omc3nYNoC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:WF5omc3nYNoC'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/humdex-teaser.mp4?v=20261208-framing" poster="images/humdex-poster.webp?v=20261208-framing" width="768" height="432" aria-label="HumDex: five individually framed demonstrations at 3x speed"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [HumDex: Humanoid Dexterous Manipulation Made Easy](https://arxiv.org/abs/2603.12260)
@@ -98,7 +98,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RSS 2026 Oral</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/vitacformer-teaser.mp4?v=20261208-feather24" poster="images/vitacformer-poster.webp?v=20261208-feather24" width="768" height="432" aria-label="ViTacFormer: full-frame hamburger demonstration at 4x speed with softly blended side padding"></video></div><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:LkGwnXOMwfcC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:LkGwnXOMwfcC'><div class='paper-box-image'><div><div class="badge">RSS 2026 Oral</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/vitacformer-teaser.mp4?v=20261208-feather24" poster="images/vitacformer-poster.webp?v=20261208-feather24" width="768" height="432" aria-label="ViTacFormer: full-frame hamburger demonstration at 4x speed with softly blended side padding"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation](https://arxiv.org/abs/2506.15953)
@@ -116,7 +116,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICRA 2026</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/imagine2act-teaser.mp4?v=20261208-fullgrid" poster="images/imagine2act-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="Imagine2Act: six complete real-robot demonstration clips"></video></div><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:W7OEmFMy1HYC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:W7OEmFMy1HYC'><div class='paper-box-image'><div><div class="badge">ICRA 2026</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/imagine2act-teaser.mp4?v=20261208-fullgrid" poster="images/imagine2act-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="Imagine2Act: six complete real-robot demonstration clips"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Imagine2Act: Leveraging Object-Action Motion Consistency from Imagined Goals for Robotic Manipulation](https://arxiv.org/abs/2509.17125)
@@ -134,7 +134,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IROS 2025 Oral</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/rwor-teaser.mp4?v=20261208-fullgrid" poster="images/rwor-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="RwoR: six downstream real-robot policy executions"></video></div><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:_FxGoFyzp5QC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:8k81kl-MbHgC'><div class='paper-box-image'><div><div class="badge">IROS 2025 Oral</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/rwor-teaser.mp4?v=20261208-fullgrid" poster="images/rwor-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="RwoR: six downstream real-robot policy executions"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [RwoR: Generating Robot Demonstrations from Human Hand Collection for Policy Learning without Robot](https://arxiv.org/abs/2507.03930)
@@ -154,7 +154,7 @@ Han Yang<sup>*</sup>, Jielin Wu<sup>*</sup>, **Liang Heng**<sup>*</sup>, Xiangru
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoRL 2025</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/3ds-vla-teaser.mp4?v=20261208-fullgrid" poster="images/3ds-vla-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="3DS-VLA: six real-robot tasks including pouring, unplugging, drawer opening, stacking, watering, and tissue picking"></video></div><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:YsMSGLbcyi4C'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:YsMSGLbcyi4C'><div class='paper-box-image'><div><div class="badge">CoRL 2025</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/3ds-vla-teaser.mp4?v=20261208-fullgrid" poster="images/3ds-vla-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="3DS-VLA: six real-robot tasks including pouring, unplugging, drawer opening, stacking, watering, and tissue picking"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [3DS-VLA: A 3D Spatial-Aware Vision Language Action Model for Robust Multi-Task Manipulation](https://openreview.net/forum?id=dT45OMevL5)
@@ -171,7 +171,7 @@ Xiaoqi Li, **Liang Heng**, Jiaming Liu, Yan Shen, Chenyang Gu, Zhuoyang Liu, Hao
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/psi01-teaser.mp4?v=20261208b" poster="images/psi01-poster.jpg" width="768" height="432" aria-label="Psi 0.1: five household tasks in one continuous humanoid demonstration at 8x speed"><a href="https://psi-lab.ai/Psi01/">Watch the demo on the project page.</a></video></div><noscript><a href="images/psi01-teaser.mp4">Play Psi 0.1 teaser</a></noscript></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:qxL8FJ1GzNcC'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/psi01-teaser.mp4?v=20261208b" poster="images/psi01-poster.jpg" width="768" height="432" aria-label="Psi 0.1: five household tasks in one continuous humanoid demonstration at 8x speed"><a href="https://psi-lab.ai/Psi01/">Watch the demo on the project page.</a></video></div><noscript><a href="images/psi01-teaser.mp4">Play Psi 0.1 teaser</a></noscript></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Ψ<sub>0.1</sub>: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
@@ -192,7 +192,7 @@ Hongyi Jing<sup>*</sup>, Jionghao Wang<sup>*</sup>, Songlin Wei<sup>*</sup>, Wei
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/spatial-umi-dream-teaser.mp4?v=20261208-fullgrid" poster="images/spatial-umi-dream-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="Spatial-UMI-Dream: six real-robot tasks in a compact two-column grid"></video></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:4TOpqqG69KYC'><div class='paper-box-image'><div><div class="badge">Preprint</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/spatial-umi-dream-teaser.mp4?v=20261208-fullgrid" poster="images/spatial-umi-dream-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="Spatial-UMI-Dream: six real-robot tasks in a compact two-column grid"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation](https://arxiv.org/abs/2611.07229)
@@ -213,7 +213,7 @@ Weiduo Yuan<sup>*</sup>, Ze Yuan<sup>*</sup>, Sihan Liu<sup>*</sup>, Jionghao Wa
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoRL 2026</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/simple-teaser.mp4?v=20261208-grid" poster="images/simple-poster.webp" width="768" height="432" aria-label="SIMPLE: four humanoid loco-manipulation scenes from the official project video"></video></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:5nxA0vEk-isC'><div class='paper-box-image'><div><div class="badge">CoRL 2026</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/simple-teaser.mp4?v=20261208-grid" poster="images/simple-poster.webp" width="768" height="432" aria-label="SIMPLE: four humanoid loco-manipulation scenes from the official project video"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation](https://arxiv.org/abs/2606.08278)
@@ -231,7 +231,7 @@ Songlin Wei<sup>*</sup>, Zhenhao Ni<sup>*</sup>, Jie Liu<sup>*</sup>, Zhenyu Zha
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/crayonrobo-teaser.mp4?v=20261208-fullgrid" poster="images/crayonrobo-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="CrayonRobo: six robot executions for place, move, rotate, pick, push, and pull"></video></div><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:9yKSN-GCB0IC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:3fE2CSJIrl8C'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><div class="teaser-frame"><video class="paper-teaser" loop muted playsinline preload="none" data-src="images/crayonrobo-teaser.mp4?v=20261208-fullgrid" poster="images/crayonrobo-poster.webp?v=20261208-fullgrid" width="768" height="432" aria-label="CrayonRobo: six robot executions for place, move, rotate, pick, push, and pull"></video></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [CrayonRobo: Object-Centric Prompt-Driven Vision-Language-Action Model for Robotic Manipulation](https://www.arxiv.org/abs/2505.02166)
@@ -249,7 +249,7 @@ Xiaoqi Li, Lingyun Xu, Mingxu Zhang, Jiaming Liu, Yan Shen, Iaroslav Ponomarenko
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src="images/mole-preview.webp" data-full="images/mole.png" alt="sym" width="800" height="282" loading="lazy" decoding="async"><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:qjMakFHDy7sC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:qjMakFHDy7sC'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src="images/mole-preview.webp" data-full="images/mole.png" alt="sym" width="800" height="282" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation](https://arxiv.org/abs/2503.20384)
@@ -270,7 +270,7 @@ Rongyu Zhang<sup>*</sup>, Menghang Dong<sup>*</sup>, Yuan Zhang, **Liang Heng**,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICRA 2025</div><img src="images/icra2025-3dwg-preview.webp" data-full="images/icra2025-3dwg.png" alt="sym" width="800" height="350" loading="lazy" decoding="async"><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:2osOgNQ5qMEC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:2osOgNQ5qMEC'><div class='paper-box-image'><div><div class="badge">ICRA 2025</div><img src="images/icra2025-3dwg-preview.webp" data-full="images/icra2025-3dwg.png" alt="sym" width="800" height="350" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [3DWG: 3D Weakly Supervised Visual Grounding via Category and Instance-Level Alignment](https://www.arxiv.org/abs/2505.01809)
@@ -290,7 +290,7 @@ Xiaoqi Li, Jiaming Liu, Nuowei Han, **Liang Heng**, Yandong Guo, Hao Dong, Yang 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="images/sc-vla-preview.webp" data-full="images/sc-vla.png" alt="sym" width="800" height="292" loading="lazy" decoding="async"><div class="cit-badge"><i class="fa fa-quote-right" aria-hidden="true"></i> <span class='show_paper_citations' data='cW-kkGwAAAAJ:Tyk-4Ss8FVUC'></span></div></div></div>
+<div class='paper-box' data-scholar-id='cW-kkGwAAAAJ:Tyk-4Ss8FVUC'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src="images/sc-vla-preview.webp" data-full="images/sc-vla.png" alt="sym" width="800" height="292" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [A Self-Correcting Vision-Language-Action Model for Fast and Slow System Manipulation](https://arxiv.org/abs/2405.17418)

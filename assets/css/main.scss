@@ -142,6 +142,7 @@ h1:before, .anchor:before {
 
 .cit-badge {
     position: absolute;
+    z-index: 2;
     right: .4em;
     bottom: .4em;
     padding: .1em .5em;
@@ -151,8 +152,6 @@ h1:before, .anchor:before {
     border-radius: 4px;
     line-height: 1.4;
 }
-.cit-badge:empty,
-.cit-badge .show_paper_citations:empty { display: none; }
 
 // total-citations badge sitting at the bottom-right of the "Google Scholar" link.
 // The sidebar links are display:block by default, which would push the badge to
